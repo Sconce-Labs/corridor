@@ -14,7 +14,7 @@ import {
   scValToNative,
   TransactionBuilder,
   xdr,
-} from "@stellar/stellar-sdk/minimal";
+} from "@stellar/stellar-sdk";
 import { CONTRACTS, NETWORK } from "./config";
 
 const server = new rpc.Server(NETWORK.rpcUrl, { allowHttp: false });

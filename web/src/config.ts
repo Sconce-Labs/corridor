@@ -29,6 +29,24 @@ export const DEMO_CORRIDOR_ID =
 export const DEMO_NULLIFIER =
   "0x1383085a55152ea6c3d5bbcb7a8d894dca0e28c2772a08659f195e1b6ada9cc7";
 
+// The M3 stack (2026-10-06): corridor 0x…04 runs the real UltraHonk verifier
+// and accepts the SDK's published test issuer, so "Get a pass" proves and
+// enters against it. Same source: corridor-contracts deployments/testnet.json
+// (m3RealVerifier).
+export const M3 = {
+  registry: "CDNVUEYOSIJE56XUVS432PJ3OUR32MA7WQXOLFMOTKC7RWFPW66ILABX",
+  attestation: "CCB4AQDGWYM27UPOGHL4RMBG7RWSP23ZZCRYU7LYWWLI4N4IMEEIRMPA",
+  verifier: "CCUWJKEAVQ2CSJWHJ6LEQYZUWRB7VGKUV6ETQJI4NZC2CKXVQZZVO2VW",
+} as const;
+
+export const PASS_CORRIDOR_ID =
+  "0x0000000000000000000000000000000000000000000000000000000000000004";
+
+export const FRIENDBOT_URL = "https://friendbot.stellar.org";
+
+export const stellarExpertTx = (hash: string) =>
+  `https://stellar.expert/explorer/testnet/tx/${hash}`;
+
 export const LINKS = {
   org: "https://github.com/Sconce-Labs",
   hub: "https://github.com/Sconce-Labs/corridor",

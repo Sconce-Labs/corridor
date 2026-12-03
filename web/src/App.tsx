@@ -1,5 +1,6 @@
 import { useEffect, useState, type FormEvent } from "react";
 import { Logo } from "./Logo";
+import { GetAPass } from "./GetAPass";
 import {
   CONTRACTS,
   DEMO_CORRIDOR_ID,
@@ -27,6 +28,7 @@ export function App() {
         <Hero />
         <HowItWorks />
         <LiveOnTestnet />
+        <GetAPass />
         <ClearanceChecker />
         <Privacy />
       </main>
@@ -50,7 +52,10 @@ function Header() {
           <a href="#live" className="hide-sm">
             Live
           </a>
-          <a href="#check">Check clearance</a>
+          <a href="#pass">Get a pass</a>
+          <a href="#check" className="hide-sm">
+            Check clearance
+          </a>
           <a className="ghbtn" href={LINKS.hub}>
             GitHub
           </a>

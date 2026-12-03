@@ -113,8 +113,9 @@ transactions below.
 | `@corridor/verify` SDK | ✅ 25 tests — Soroban reads, `buildWitness`, `verifyWitnessLocally`, 3-step issuance, Grumpkin signer |
 | Poseidon2 + Schnorr conformance (circuit ⇄ SDK ⇄ Soroban) | ✅ pinned vectors match on all arities the circuit uses |
 | Web app (`web/`) | ✅ public site + live testnet reads + operator clearance checker → [corridor-pink.vercel.app](https://corridor-pink.vercel.app) |
+| **Holder flow in the browser** | ✅ **Get a pass** on the site: a fresh holder secret, a test-issuer credential, a real UltraHonk proof made in the tab (about 12 s), and `enter` on corridor `0x…04` → `is_cleared == true`; a replay is rejected with `NullifierUsed`. First run 2026-12-03 |
 | Midnight `corridor.compact` issuer registry | ✅ compiles in CI (6-circuit ZK keyset); deploy tooling Option-B-ready; ⏳ simulator tests + Preprod deploy (M4) |
-| Holder/operator flows + fee-sponsoring tx-relayer | ⏳ **M6** — [`docs/TX_RELAYER.md`](./docs/TX_RELAYER.md) |
+| Fee-sponsoring tx-relayer (unlinkable submission) | ⏳ **M6** — [`docs/TX_RELAYER.md`](./docs/TX_RELAYER.md). Until then the browser flow pays with a throwaway testnet account, which is visible next to the pass |
 
 ### Deployed addresses (Stellar testnet)
 

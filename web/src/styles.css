@@ -569,3 +569,13 @@ section.band > .wrap > p.sub {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
+
+/* Get a pass */
+.pass-steps { list-style: none; margin: 0 0 16px; padding: 0; display: grid; gap: 10px; }
+.pass-step { display: grid; grid-template-columns: 22px 1fr; gap: 10px; align-items: start; }
+.pass-step.idle { color: var(--text-dim); }
+.pass-mark { display: inline-flex; width: 22px; height: 22px; align-items: center; justify-content: center; border-radius: 50%; background: var(--bg-sunken); font-size: 13px; }
+.pass-step.done .pass-mark { background: var(--good-bg); color: var(--good); }
+.pass-step.failed .pass-mark { background: var(--bad-bg); color: var(--bad); }
+.pass-detail { font-size: 13px; margin-top: 2px; overflow-wrap: anywhere; }
+.pass-time { font-size: 12px; }

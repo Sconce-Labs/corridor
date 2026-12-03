@@ -75,3 +75,6 @@ temp/
 assets/node_modules/
 __pycache__/
 *.pyc
+
+# The site vendors a built SDK (web/scripts/vendor-sdk.sh).
+!web/vendor/corridor-verify/dist/

@@ -182,7 +182,7 @@ export async function getPass(emit: (e: StepEvent) => void): Promise<PassResult>
         return r.status === "SUCCESS" ? "unexpected: the replay was accepted" : `rejected on chain (${r.status})`;
       } catch (e) {
         const msg = e instanceof Error ? e.message : String(e);
-        return /#12/.test(msg) ? "rejected: NullifierUsed (contract error #12)" : `rejected: ${msg.slice(0, 160)}`;
+        return /Contract, #12\b/.test(msg) ? "rejected: NullifierUsed (contract error #12)" : `rejected: ${msg.slice(0, 160)}`;
       }
     },
   };

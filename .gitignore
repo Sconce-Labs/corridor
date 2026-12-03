@@ -73,3 +73,5 @@ temp/
 .midnight-wallet-state/
 .vercel
 assets/node_modules/
+__pycache__/
+*.pyc
